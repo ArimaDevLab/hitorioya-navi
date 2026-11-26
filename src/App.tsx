@@ -117,7 +117,7 @@ export default function App() {
         <button className="brand" onClick={restart} aria-label="最初の画面へ">
           <span className="brand-mark" aria-hidden>90</span>
           <span>
-            <span className="brand-title">ひとり親 はじめの90日ナビ</span>
+            <span className="brand-title">親子の新生活 はじめの90日ナビ</span>
             <span className="brand-sub">相模原市版・試作</span>
           </span>
         </button>
@@ -161,7 +161,7 @@ export default function App() {
 function Intro({ onStart }: { onStart: () => void }) {
   return (
     <section className="intro">
-      <p className="eyebrow">相模原市にお住まいのひとり親の方へ</p>
+      <p className="eyebrow">離婚・別居・死別のあと、相模原市で暮らす親子へ</p>
       <h1>
         最初の90日に、
         <br />
